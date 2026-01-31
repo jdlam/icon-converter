@@ -1,0 +1,28 @@
+{
+  "name": "icons-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to convert images into web-ready icons with resizing, background removal, and light/dark variants",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "icons": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "icons",
+    "favicon",
+    "image",
+    "cli",
+    "converter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@imgly/background-removal-node": "^1.4.0",
+    "commander": "^12.0.0",
+    "png-to-ico": "^2.1.0",
+    "sharp": "^0.33.0"
+  }
+}
